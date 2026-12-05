@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Aniket AI</string>
+    <string name="app_tagline">Your Smart AI Assistant</string>
+    <string name="developer_name">Aniket Mhaske</string>
+    <string name="greeting">Hello! I\'m Aniket AI.</string>
+    <string name="subtitle">How can I help you today?</string>
+</resources>
+

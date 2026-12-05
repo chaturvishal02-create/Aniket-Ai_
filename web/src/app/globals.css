@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #0a0a0f;
+  --bg-charcoal: #12121a;
+  --bg-card: #1a1a25;
+  --bg-surface: #16161f;
+  --bg-ai-bubble: #1a1a28;
+  --purple: #7c4dff;
+  --blue: #448aff;
+  --light-purple: #b39ddb;
+  --text-primary: #e8e8f0;
+  --text-secondary: #9898b0;
+  --text-hint: #5a5a70;
+  --accent-green: #00e5a0;
+  --accent-red: #ff5252;
+  --glass-border: rgba(255, 255, 255, 0.14);
+}
+
+@theme inline {
+  --color-background: var(--bg-deep);
+  --color-foreground: var(--text-primary);
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Fira Code", monospace;
+}
+
+html,
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  color-scheme: dark;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(124, 77, 255, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 77, 255, 0.6);
+}
+
+@keyframes orbFloat {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(18px, -22px) scale(1.06);
+  }
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+.animate-orb-slow {
+  animation: orbFloat 9s ease-in-out infinite;
+}
+
+.animate-orb-reverse {
+  animation: orbFloat 11s ease-in-out infinite reverse;
+}
+
+.animate-pulse-dot {
+  animation: pulseDot 1.1s ease-in-out infinite;
+}
