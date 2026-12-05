@@ -8,7 +8,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   ttsRate: 1.0,
   ttsPitch: 1.0,
   autoSpeak: false,
-  modelName: "gemini-1.5-flash",
+  modelName: "gemini-2.5-flash",
 };
 
 function isBrowser(): boolean {

@@ -13,7 +13,7 @@ export async function POST(req: NextRequest) {
 
     const result = await forwardToAiBackend("/api/chat", {
       messages: body.messages.slice(-20),
-      model: body.model || "gemini-1.5-flash",
+      model: body.model || "gemini-2.5-flash",
     });
 
     return NextResponse.json(result.data, { status: result.status });

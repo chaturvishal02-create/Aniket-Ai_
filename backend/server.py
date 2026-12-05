@@ -78,8 +78,8 @@ else:
     logger.warning("GEMINI_API_KEY is not set in backend/.env — AI responses will return 503 until configured.")
 
 # Models
-TEXT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-1.5-flash")
-VISION_MODEL = os.environ.get("GEMINI_VISION_MODEL", "gemini-1.5-flash")
+TEXT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+VISION_MODEL = os.environ.get("GEMINI_VISION_MODEL", "gemini-2.5-flash")
 
 # Rate limiting (simple in-memory, use Redis in production)
 from collections import defaultdict, deque

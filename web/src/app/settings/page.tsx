@@ -73,7 +73,7 @@ export default function SettingsPage() {
               icon={<Cpu className="h-4 w-4 text-[#7C4DFF]" />}
               iconBg="bg-[#7C4DFF]/10"
               title="AI Model"
-              subtitle="Gemini 1.5 Flash (Multimodal)"
+              subtitle="Gemini 2.5 Flash (Multimodal)"
             />
             <SettingRow
               icon={<User className="h-4 w-4 text-[#00E5A0]" />}

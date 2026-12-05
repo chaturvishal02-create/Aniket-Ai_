@@ -84,7 +84,11 @@ export async function forwardToAiBackend(
   }
 
   // 2. Server-side Gemini REST API fallback (keeps GEMINI_API_KEY strictly on the server)
-  const modelName = payload.model || "gemini-1.5-flash";
+  const requestedModel = payload.model || "gemini-2.5-flash";
+  const modelName =
+    requestedModel === "gemini-1.5-flash" || requestedModel === "gemini-pro"
+      ? "gemini-2.5-flash"
+      : requestedModel;
   const isVision = endpoint === "/api/chat/vision" && Boolean(payload.imageBase64);
 
   const contents = payload.messages.map((m) => ({
